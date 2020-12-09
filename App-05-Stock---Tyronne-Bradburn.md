@@ -76,6 +76,11 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 
 ## Evaluation (10  Marks)
 
+* add save 
+* load to files
+* add product description 
+* add product price 
+* add product picture  
 
 
 
